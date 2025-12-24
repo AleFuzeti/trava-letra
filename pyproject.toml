@@ -1,0 +1,16 @@
+[tool.black]
+line-length = 88
+target-version = ['py312']
+include = '\.pyi?$'
+
+[tool.ruff]
+line-length = 88
+select = [
+  "E", "F", "W", "F401", "F821", "F822", "I", "B", "TC", "S",
+]
+exclude = [
+  "__pycache__",
+  "build",
+  "dist",
+  "apk_final",
+]
