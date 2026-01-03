@@ -1,0 +1,7 @@
+{
+  "skow": ["/assets/skow/skow_5.mp3"],
+  "alarm": ["/assets/alarm/alarm_4.mp3"],
+  "fast": ["/assets/fast/fast_1.mp3", "/assets/fast/fast_2.mp3"],
+  "victory": ["/assets/victory/victory_1.mp3", "/assets/victory/victory_2.mp3", "/assets/victory/victory_3.mp3", "/assets/victory/victory_4.mp3"],
+  "mega": ["/assets/mega/mega-1.mp3"]
+}

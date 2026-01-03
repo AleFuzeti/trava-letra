@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Trava Letra</string>
+    <string name="title_activity_main">Trava Letra</string>
+    <string name="package_name">com.travaletra.app</string>
+    <string name="custom_url_scheme">com.travaletra.app</string>
+</resources>
